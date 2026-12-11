@@ -1,0 +1,6 @@
+{
+  "name": "RAFSAN",
+  "description": "RAFSAN — Modern minimalist real estate platform showcasing residential and commercial properties across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
